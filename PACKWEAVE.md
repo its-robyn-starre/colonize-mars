@@ -1,6 +1,6 @@
 # colonize mars
 
-**Minecraft 1.21.1 · NeoForge 21.1.265**, 100 mods (17 dependencies), 4 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.265**, 101 mods (17 dependencies), 4 resource packs, 1 shader
 
 ## Contents
 
@@ -102,6 +102,7 @@
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`
 - [Sophisticated Storage](https://www.curseforge.com/projects/619320) `sophisticatedstorage-1.21.1-1.6.20.2239.jar`
 - [Spice of Life: Valheim Reforged](https://modrinth.com/project/spice-of-life-valheim-reforged) `1.1.7`
+- [Structurify - Structure Control](https://modrinth.com/project/structurify) `neoforge-2.0.43+mc1.21.1`
 - [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.4`
 - [Titanium](https://modrinth.com/project/titanium) `1.21-4.0.43`
 - [WeatherForecast](https://modrinth.com/project/weatherforecast) `1.3.0`

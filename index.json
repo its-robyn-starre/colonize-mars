@@ -437,6 +437,10 @@
       "sha1": "82aeb499938031c9f9d2a1e11c82706de1efba55"
     },
     {
+      "path": "content/mods/structurify.json",
+      "sha1": "fa54d1a6d04686f3a23ffaba101b51f5534382db"
+    },
+    {
       "path": "content/mods/supplementaries.json",
       "sha1": "86d7fa17b835591fb1c374b56ab4159edd48e1a7"
     },
@@ -466,7 +470,7 @@
     },
     {
       "path": "content/mods/yacl.json",
-      "sha1": "6b2cfc3a9aaaa37f2e3fcc75440b8a9f6d0334fa"
+      "sha1": "6a9575a226740315e815879b2a3f1f7a13315a91"
     },
     {
       "path": "content/resourcepacks/brass-age.json",
@@ -950,7 +954,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "22128141cd5545e24a11d6e4f4fb5e531a483d61"
+      "sha1": "0225bb7eb72634e3f017267aff549df72000520f"
     },
     {
       "path": "overrides/config/fancymenu/assets/twry.png",
@@ -1258,7 +1262,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "e233769c8fa8f6046fa759cad97e0f3a19f8f9ee"
+      "sha1": "83ec571d4da47a81df3f05a367a473bcd7f3bca5"
     },
     {
       "path": "overrides/config/jade/hide-blocks.json",
@@ -1378,7 +1382,7 @@
     },
     {
       "path": "overrides/config/kubejsstudio.json",
-      "sha1": "acc77ed05003f5e5ed7a61c809d9411cb69057e1"
+      "sha1": "b8312c13e187c6a26e1b9faba5aa95cfc5951e81"
     },
     {
       "path": "overrides/config/kubejsstudio/pending.json",
@@ -1691,6 +1695,14 @@
     {
       "path": "overrides/config/sporenexus/generated_pack/pack.mcmeta",
       "sha1": "83074e76b7fbe7ca25627cb0b404fdaab7b96a1c"
+    },
+    {
+      "path": "overrides/config/structurify.json",
+      "sha1": "a1d6df966f903a2202bb971b445542cfde861344"
+    },
+    {
+      "path": "overrides/config/structurify/structurify_backup_2026-11-29_15-53-37.json",
+      "sha1": "5d98b436c63ec5e6fa24a15dff4db57055d2d664"
     },
     {
       "path": "overrides/config/supplementaries-client.toml",
@@ -2314,7 +2326,7 @@
     },
     {
       "path": "overrides/config/worldedit/worldedit.properties",
-      "sha1": "71db9c6d6b94a58af74eea6a931ea5731b66e941"
+      "sha1": "4e0a6f7df8f29056748c7358e55001858045afc6"
     },
     {
       "path": "overrides/config/xaero/lib/client.cfg",
@@ -4530,7 +4542,7 @@
     },
     {
       "path": "overrides/kubejs/server_scripts/kubejsstudio/kubejsstudio.js",
-      "sha1": "20d246ad35beb3790805e7452baf3866896e4054"
+      "sha1": "529bf4140df32e8f6ba773eb9d29ff541ee44308"
     },
     {
       "path": "overrides/kubejs/server_scripts/kubejsstudio/loot_tables.js",
@@ -4538,7 +4550,7 @@
     },
     {
       "path": "overrides/kubejs/server_scripts/kubejsstudio/recipes.js",
-      "sha1": "9b19406cbd7b7d2ff776f471fb80e4d3ea536cb9"
+      "sha1": "bc25a89f7f6b1ac56505ec717484ee40fb34212d"
     },
     {
       "path": "overrides/kubejs/server_scripts/kubejsstudio/tags/block.js",
@@ -4562,7 +4574,7 @@
     },
     {
       "path": "overrides/kubejsstudio/intel.json",
-      "sha1": "f1e2012b9a5899c126c782b2e819aa3f62f1a416"
+      "sha1": "3bfcbab5debdbbde53b87e701e6915217e6dc676"
     },
     {
       "path": "overrides/options.txt",
@@ -4630,7 +4642,7 @@
     },
     {
       "path": "overrides/xaero/minimap/worldgen test (1)/dim%ad_astra$mars/waypoints.txt",
-      "sha1": "c2dde55251ec631bdd1daf80b8e56e377c7898c3"
+      "sha1": "db71825947eae28a8c4b51c50408d9d11cc05b1a"
     },
     {
       "path": "overrides/xaero/minimap/worldgen test/config.txt",
@@ -5886,19 +5898,19 @@
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/-1_-1.xwmc.outdated",
-      "sha1": "1b3737a945a7760fcdd3e5272ed073c2c23f77b5"
+      "sha1": "384b038d0a318a22e307278083f4ba15934fa552"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/-1_0.xwmc.outdated",
-      "sha1": "02a45c1ed34f803da7d5be4420c97adf9bece768"
+      "sha1": "698aaf83e93c466179c9516ab1b4a3fe9abfe7a5"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/0_-1.xwmc.outdated",
-      "sha1": "96b89bcf1baae5a9be1671008429e64794b1c611"
+      "sha1": "c6d2f3ced95979bddeead37aa7b0f792e224892c"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/0_0.xwmc.outdated",
-      "sha1": "e4f4138daefcaa4f84d74639d9fdef4f0e81d53c"
+      "sha1": "2f2a3fdaf96c9c2214aff2ca9cf88f04a346f02d"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/dimension_config.txt",

@@ -333,3 +333,19 @@ ServerEvents.generateData('after_mods', event => {
       }
     )
 })
+// kubejsstudio custom: kubejsstudio:ceramic_bucket_marsstone
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/ceramic_bucket_marsstone',
+      {
+        "type": "kubejs:shaped",
+        "result": {"id":"ceramicbucket:ceramic_bucket","count":1},
+        "pattern": ["# ","##"],
+        "key": {"#":{"item":"ad_astra:mars_cobblestone"}},
+        "_kubejs_changed_marker": {
+          "source": "server_scripts:kubejsstudio/recipes.js",
+          "line": 36
+        }
+      }
+    )
+})
