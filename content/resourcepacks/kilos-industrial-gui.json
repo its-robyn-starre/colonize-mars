@@ -1,0 +1,23 @@
+{
+  "name": "Kilo's Industrial GUI",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "feC8uSVQ",
+      "slug": "kilos-industrial-gui",
+      "versionId": "M18c9ABx",
+      "versionNumber": "v1.0.1",
+      "filename": "Kilo's Industrial GUI 1.21.8-v1.0.1.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/feC8uSVQ/versions/M18c9ABx/Kilo%27s%20Industrial%20GUI%201.21.8-v1.0.1.zip",
+      "sha1": "cfe542b457824116c299cc38bec4f69e25a87f8f",
+      "sha512": "baa30a9756008c6c117ba345cee7a77b306fde4a5a31b20bd32a95f8d4e8e157b597936dddc116ebc9623ec79fd61a16dc1d68674db18ca2fe22bf732ebde5a6",
+      "fileSize": 554461
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

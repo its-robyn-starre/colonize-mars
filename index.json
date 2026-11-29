@@ -477,6 +477,10 @@
       "sha1": "d0e6208957db51b717de62478c6ced5b3bbab44b"
     },
     {
+      "path": "content/resourcepacks/kilos-industrial-gui.json",
+      "sha1": "80ff7a1516c0ae4a6eb05747c6770877bb0f40a2"
+    },
+    {
       "path": "content/resourcepacks/metal-cogwheel.json",
       "sha1": "79d0dfb82053c5b9f2eed1d533add75bffa0d3cc"
     },
@@ -946,7 +950,7 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "d1e396e276f9b3f47566a13024002f2872837b3c"
+      "sha1": "3c52e0eedee0b40fe4d7e89e4a69f16d3f14d81e"
     },
     {
       "path": "overrides/config/fancymenu/custom_gui_screens.txt",
@@ -1206,7 +1210,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "867e16d2b63b1db17e927a1e3c5c624b14f9af85"
+      "sha1": "53d0cb38aa4cf9f5324351db629e38aa2b27cdee"
     },
     {
       "path": "overrides/config/jade/hide-blocks.json",
@@ -1326,7 +1330,7 @@
     },
     {
       "path": "overrides/config/kubejsstudio.json",
-      "sha1": "179ca744fb7e6439d95621421470f72537f85dd7"
+      "sha1": "fe05d8e4d70c4594c9a63c4a658419dfdefa29f5"
     },
     {
       "path": "overrides/config/kubejsstudio/pending.json",
@@ -2262,7 +2266,7 @@
     },
     {
       "path": "overrides/config/worldedit/worldedit.properties",
-      "sha1": "57020ed433fa18b9fb43a00364abe49c0ca38aa4"
+      "sha1": "5597ac9430062e2fec6c7d171749c8b9c9c57aa1"
     },
     {
       "path": "overrides/config/xaero/lib/client.cfg",
@@ -2389,96 +2393,2024 @@
       "sha1": "d0bdab3d090ef649cbf1c400de7dc570f5dbe95f"
     },
     {
-      "path": "overrides/kubejs/assets/minecraft/textures/gui/accessibility.png",
-      "sha1": "9f9a79fbcfd8f08ae15611df1749fff97aaccef4"
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/advancements/backgrounds/adventure.png",
+      "sha1": "d52465498a7cadec110a8d2f94fe1968921ea883"
     },
     {
-      "path": "overrides/kubejs/assets/minecraft/textures/gui/slider.png",
-      "sha1": "a75e7be8cee94dcf8ef069c8ecd002caf8b77e49"
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/advancements/backgrounds/end.png",
+      "sha1": "e71f14b9a3cb3c23bd17df5cf51a58bdf55668b7"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/advancements/backgrounds/husbandry.png",
+      "sha1": "a7e2b98c017f9c85a296efc09dca5f0bad017a97"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/advancements/backgrounds/nether.png",
+      "sha1": "2cd1716774f8443529f7d512ade201ee8b41ef16"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/advancements/backgrounds/stone.png",
+      "sha1": "11c169aa4872f54470fe16f80fdb4ba3c896b552"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/advancements/window.png",
+      "sha1": "0436088b515647c65e1ec02b9dd1760d87b212cc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/book.png",
+      "sha1": "750c62f8e23d8276457739074b41794980457ded"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/demo_background.png",
+      "sha1": "5b555eac1bd00a6cf724469ce7256845e484e3a3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/footer_separator.png",
+      "sha1": "10d7b7a46b1afe490debd217a5b8eeb46e66dbb2"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/header_separator.png",
+      "sha1": "acd9ec13a930b2ca9bc69debad8c48ba9a85a4c3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/inworld_footer_separator.png",
+      "sha1": "10d7b7a46b1afe490debd217a5b8eeb46e66dbb2"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/inworld_header_separator.png",
+      "sha1": "acd9ec13a930b2ca9bc69debad8c48ba9a85a4c3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/inworld_menu_background.png",
+      "sha1": "1961d14137773378fbe21698eab707937ba64b87"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/inworld_menu_list_background.png",
+      "sha1": "0f11ce6b251af82888ddbd87057e4ad1bfdb9752"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/menu_background.png",
+      "sha1": "1961d14137773378fbe21698eab707937ba64b87"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/menu_list_background.png",
+      "sha1": "0f11ce6b251af82888ddbd87057e4ad1bfdb9752"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/recipe_book.png",
+      "sha1": "98da8981da92976e0494af8c9c2a5f2ef75dd47f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/box_obtained.png",
+      "sha1": "02b7e5c3feca998002ef3ebbd30e59f39e48506a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/box_obtained.png.mcmeta",
+      "sha1": "6d13859f210f621e9fd74ac436f28dc7c5938e1b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/box_unobtained.png",
+      "sha1": "419017f5504699d4e93d97b0805a112494d209fc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/box_unobtained.png.mcmeta",
+      "sha1": "6d13859f210f621e9fd74ac436f28dc7c5938e1b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/challenge_frame_obtained.png",
+      "sha1": "ce7535b5d0d22826f6319d88a07f019030b2e065"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/challenge_frame_unobtained.png",
+      "sha1": "940aca10b87ba6c71c5a10c066dc7a72fbc2a7b4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/goal_frame_obtained.png",
+      "sha1": "7533e04d4da5e8820295e3fb6a9eae0b8ae9f22a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/goal_frame_unobtained.png",
+      "sha1": "75ff424f6f902476fc066d39eeb5c2147dfa3908"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_left.png",
+      "sha1": "6073b7b51c7a76a372b1bd29facea8c2ca904f08"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_left_selected.png",
+      "sha1": "69c1aa15dc73cd33ac15eaa113e917ed6b1bc199"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_middle.png",
+      "sha1": "9eb5d9145826910f422c63aab831f2d61fa3dc51"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_middle_selected.png",
+      "sha1": "e501c7b7ae33ec47b7dbbcc0f281df1c671c89c4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_right.png",
+      "sha1": "bf649b3f27a1877592ed9d6b455878e0550a5808"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_right_selected.png",
+      "sha1": "b464c523889e503abbd3f85da7c3e46128aeabf2"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_left.png",
+      "sha1": "b39c204947226ba84d0c0dd9c6a17fe2ab76d416"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_left_selected.png",
+      "sha1": "45a1ae209a2f3c8e1b8aff056ec1faf5adf64db9"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_middle.png",
+      "sha1": "2ee619a8d866127b0b93ef6e23451d7fd50c2b71"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_middle_selected.png",
+      "sha1": "3f8b417f617119288c16d62ef98d9a01530fefd9"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_right.png",
+      "sha1": "a0fde9da053a004b10e2a9bec084aab84b14fba5"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_right_selected.png",
+      "sha1": "1c7c50da4795f7a7d41b40e8d7e110ca0172d337"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_left_bottom.png",
+      "sha1": "f6e671cbdc2c8ab213a5f23fc02c20807dbdb737"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_left_bottom_selected.png",
+      "sha1": "00e2d0aa9e2f0e5a95f844ad9aa01422a244b1ab"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_left_middle.png",
+      "sha1": "f6e671cbdc2c8ab213a5f23fc02c20807dbdb737"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_left_middle_selected.png",
+      "sha1": "b3d3fa6bbcd7c2508f1c4152086043576fc122e6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_left_top.png",
+      "sha1": "f6e671cbdc2c8ab213a5f23fc02c20807dbdb737"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_left_top_selected.png",
+      "sha1": "d65fcd710a705b2d358356a3d144d7cdda072b20"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_right_bottom.png",
+      "sha1": "bb25f466a28b1fa011ef30615210508dd3c84ae0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_right_bottom_selected.png",
+      "sha1": "4dc93f6a4df2faa669c173d6d3753b0f6e2f1181"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_right_middle.png",
+      "sha1": "bb25f466a28b1fa011ef30615210508dd3c84ae0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_right_middle_selected.png",
+      "sha1": "a2bb675a9d332c7ebafe96619c62a07308e86183"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_right_top.png",
+      "sha1": "bb25f466a28b1fa011ef30615210508dd3c84ae0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_right_top_selected.png",
+      "sha1": "d329183138efd08798a990efc610e42dbefe81ab"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/task_frame_obtained.png",
+      "sha1": "0b8deaa342a10edd605ede26bff137e3560ec0d2"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/task_frame_unobtained.png",
+      "sha1": "4322bc5f8ae9d6ab5abecfd3dc591ba38bddb4fc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/title_box.png",
+      "sha1": "e6e81ea252c6e7b23926003f4ef14ac258268b34"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/advancements/title_box.png.mcmeta",
+      "sha1": "6d13859f210f621e9fd74ac436f28dc7c5938e1b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/blue_background.png",
+      "sha1": "e2d62912c27ccf251fd5851f67e81a34f244777d"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/blue_progress.png",
+      "sha1": "b51d41c31962fc64634cb9b8ad1747a63e2eb536"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/green_background.png",
+      "sha1": "638b14900f572e59276bbf0afd80ec609408afd4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/green_progress.png",
+      "sha1": "2eadb4e1c53e9b7ceb6993a2ddeab938861a23fb"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/notched_10_background.png",
+      "sha1": "d24f58e2bb93ff906cac7e7d99c36e7ea96380f1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/notched_10_progress.png",
+      "sha1": "d24f58e2bb93ff906cac7e7d99c36e7ea96380f1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/notched_12_background.png",
+      "sha1": "8a28f55c7fff6571f43494d79adc226ec546f2a6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/notched_12_progress.png",
+      "sha1": "8a28f55c7fff6571f43494d79adc226ec546f2a6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/notched_20_background.png",
+      "sha1": "46487e44153e70078702104a302050b3e72fee8e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/notched_20_progress.png",
+      "sha1": "46487e44153e70078702104a302050b3e72fee8e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/notched_6_background.png",
+      "sha1": "9602b5d52e32ef103b1f8098fd7f0b4003abcd93"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/notched_6_progress.png",
+      "sha1": "9602b5d52e32ef103b1f8098fd7f0b4003abcd93"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/pink_background.png",
+      "sha1": "1b0a04eb0ee057c924e28d2c75ba28011883d76a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/pink_progress.png",
+      "sha1": "c2b2befecfbd6b635f39e0ae216255755b9d5720"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/purple_background.png",
+      "sha1": "c194e987908daf426abdd2a4f44519eba04561de"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/purple_progress.png",
+      "sha1": "a7e028ef501ac4410945b4967eaaeb313a2ccf32"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/red_background.png",
+      "sha1": "81131e076bfecbadbb257fccd32da0fb2f4d5d13"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/red_progress.png",
+      "sha1": "30ea6a6c457e003b5b932a725af4b0da828099ea"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/white_background.png",
+      "sha1": "fa3e896755bfdac917058723af8f6997016c087a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/white_progress.png",
+      "sha1": "8312630c9b6624d0c1987f0ba4fd58782186fe1e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/yellow_background.png",
+      "sha1": "5b529db98a5af56b3e6ca7bd60c93617c3b290c0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/boss_bar/yellow_progress.png",
+      "sha1": "b470efa80d24457b4bf68511729a249163b7a612"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/anvil/error.png",
+      "sha1": "9ec3917c74f0c8c88843086b69b941f44e08e0b1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/anvil/text_field.png",
+      "sha1": "27b628f6dbd81ce23802ba5b29dd2f529e897883"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/anvil/text_field_disabled.png",
+      "sha1": "095d7eda0dfa0d7b705b383c1fda8ab988df8718"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/beacon/button.png",
+      "sha1": "5457d466750956ad30dcca194402fc5091818f48"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/beacon/button_disabled.png",
+      "sha1": "7c843e6b10451db0432a973157b7759a2fcae052"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/beacon/button_highlighted.png",
+      "sha1": "6b21e0f1a751e07edd6c9a77f214869f89d044f9"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/beacon/button_selected.png",
+      "sha1": "c8ac67d36c966bfe8892422767d2e05e38198e75"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/beacon/cancel.png",
+      "sha1": "f9a45c4e321611070d3996bf23a6de86f2a0db66"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/beacon/confirm.png",
+      "sha1": "47b67560532a75f8ea1c66a555c8e811279e0713"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/blast_furnace/burn_progress.png",
+      "sha1": "5ad23e313c52131a5d2e73397c451e66a017b719"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/blast_furnace/lit_progress.png",
+      "sha1": "73e08fc600a2dcb3fb6264a19e296ef49a4bfef8"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/brewing_stand/brew_progress.png",
+      "sha1": "33b57bcccba692326537798e8fed4f84117c86a8"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/brewing_stand/bubbles.png",
+      "sha1": "b82ae8b4d80f7fee82da8eaff9e631310b5e08f5"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/brewing_stand/fuel_length.png",
+      "sha1": "723f96d23cd328aea8712c9eb5aa58ca65a690ae"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_border.png",
+      "sha1": "e1cd4f73a636875efba625ac8c958dae8ea96f65"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_border.png.mcmeta",
+      "sha1": "63d25ce1ca8fbd4fd73c47d0c6d00822cb08cac9"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_fill.png",
+      "sha1": "8a37351d642a95502e7e3f76426dc223e118d12d"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_fill.png.mcmeta",
+      "sha1": "1e71e1a16ea6317b5d2b4f1e8e8e51539d4e04cc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_full.png",
+      "sha1": "9032153812e54cf597f61143df36fc97f7601238"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_full.png.mcmeta",
+      "sha1": "1e71e1a16ea6317b5d2b4f1e8e8e51539d4e04cc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/slot_background.png",
+      "sha1": "f26acf3d7989004012d1aedde0be1dc63012dbc4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/slot_background.png.mcmeta",
+      "sha1": "d5f535b19b8557079697d6fa66432e1bfa03bd54"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/slot_highlight_back.png",
+      "sha1": "a1f9d103cc0fd6e8f1f8fb8677b4fccd8530b493"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/slot_highlight_back.png.mcmeta",
+      "sha1": "d5f535b19b8557079697d6fa66432e1bfa03bd54"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/slot_highlight_front.png",
+      "sha1": "85473e4c8ba76b99f9a0836c68bf545fdc75b037"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/bundle/slot_highlight_front.png.mcmeta",
+      "sha1": "d5f535b19b8557079697d6fa66432e1bfa03bd54"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/cartography_table/duplicated_map.png",
+      "sha1": "8c0577f349f72f2aa198091cc9d3a705cb68d17f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/cartography_table/error.png",
+      "sha1": "9ec3917c74f0c8c88843086b69b941f44e08e0b1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/cartography_table/locked.png",
+      "sha1": "74ef16bfcde1f27d94f3d429ab6ac036279875bf"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/cartography_table/map.png",
+      "sha1": "7a089d51b308e57e53c004bf21ac6aacd29c6cbb"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/cartography_table/scaled_map.png",
+      "sha1": "5f6d086d04a7bc97947bc9fb910d4b5818b16588"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/crafter/disabled_slot.png",
+      "sha1": "a2ba14b0e1f89fa68f311611abd1eb84d7e57d89"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/crafter/powered_redstone.png",
+      "sha1": "65bed28f881865f0ea5b78be218741c98b358e49"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/crafter/unpowered_redstone.png",
+      "sha1": "48f44640c0b0ce1e93e7513a8d329ea0676d30e5"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/scroller.png",
+      "sha1": "7d1c5e2b10699d5be9bfab4f192f924c17d0827f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/scroller_disabled.png",
+      "sha1": "e6256260f05d740e4eb99defb479d04db59df6c3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_1.png",
+      "sha1": "7fb19cba7bed90c98762bf72b0eb9762a4e53dd4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_2.png",
+      "sha1": "9ddeeaa817a5817c5bf73dd541f45f1c61181926"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_3.png",
+      "sha1": "9ddeeaa817a5817c5bf73dd541f45f1c61181926"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_4.png",
+      "sha1": "9ddeeaa817a5817c5bf73dd541f45f1c61181926"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_5.png",
+      "sha1": "9ddeeaa817a5817c5bf73dd541f45f1c61181926"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_6.png",
+      "sha1": "9ddeeaa817a5817c5bf73dd541f45f1c61181926"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_7.png",
+      "sha1": "06f722faaf179938009f628f530cb315703f4361"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_1.png",
+      "sha1": "47997e198caf433781668e64005571bc647d883e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_2.png",
+      "sha1": "47997e198caf433781668e64005571bc647d883e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_3.png",
+      "sha1": "47997e198caf433781668e64005571bc647d883e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_4.png",
+      "sha1": "47997e198caf433781668e64005571bc647d883e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_5.png",
+      "sha1": "47997e198caf433781668e64005571bc647d883e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_6.png",
+      "sha1": "47997e198caf433781668e64005571bc647d883e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_7.png",
+      "sha1": "47997e198caf433781668e64005571bc647d883e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_1.png",
+      "sha1": "77ee1d98deb0f152c16cbbef707028878476ec1c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_2.png",
+      "sha1": "7a0f2cbce59ebcb4c98714e02c7cc22af8ba85ba"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_3.png",
+      "sha1": "7a0f2cbce59ebcb4c98714e02c7cc22af8ba85ba"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_4.png",
+      "sha1": "7a0f2cbce59ebcb4c98714e02c7cc22af8ba85ba"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_5.png",
+      "sha1": "7a0f2cbce59ebcb4c98714e02c7cc22af8ba85ba"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_6.png",
+      "sha1": "7a0f2cbce59ebcb4c98714e02c7cc22af8ba85ba"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_7.png",
+      "sha1": "94dd3eca5715f6aed62433bdad319ab7c50f954f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_1.png",
+      "sha1": "5a2b21dec2a136278352be8b607c4a31f2575a26"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_2.png",
+      "sha1": "5a2b21dec2a136278352be8b607c4a31f2575a26"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_3.png",
+      "sha1": "5a2b21dec2a136278352be8b607c4a31f2575a26"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_4.png",
+      "sha1": "5a2b21dec2a136278352be8b607c4a31f2575a26"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_5.png",
+      "sha1": "5a2b21dec2a136278352be8b607c4a31f2575a26"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_6.png",
+      "sha1": "5a2b21dec2a136278352be8b607c4a31f2575a26"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_7.png",
+      "sha1": "5a2b21dec2a136278352be8b607c4a31f2575a26"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot.png",
+      "sha1": "f49a6c286e5262564882d2c598c705584c34d3a2"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_disabled.png",
+      "sha1": "bac1a8ff2405eca90858a00fc0fc1ff7f7cc7bce"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_highlighted.png",
+      "sha1": "43341cd781940638f3447f26c5fe5d379c653a4b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/enchanting_table/level_1.png",
+      "sha1": "c3473f296e16ca376c0be8425999cb2df485063f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/enchanting_table/level_1_disabled.png",
+      "sha1": "d3ae5a04153ea10b92a200c50f5ddff89ff80317"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/enchanting_table/level_2.png",
+      "sha1": "c5b269e4b990a82983205295e6e650416c5889e1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/enchanting_table/level_2_disabled.png",
+      "sha1": "8505fda8b0fc85cd7650335fe47f719e1a68cdd8"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/enchanting_table/level_3.png",
+      "sha1": "40d0a4f71737dd4dd9745f0d51fbd14d7ce2f657"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/enchanting_table/level_3_disabled.png",
+      "sha1": "dc5ea3e62485b46637f9d5f5da032fadeb0bc8e2"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/furnace/burn_progress.png",
+      "sha1": "5ad23e313c52131a5d2e73397c451e66a017b719"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/furnace/lit_progress.png",
+      "sha1": "73e08fc600a2dcb3fb6264a19e296ef49a4bfef8"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/grindstone/error.png",
+      "sha1": "9ec3917c74f0c8c88843086b69b941f44e08e0b1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/horse/chest_slots.png",
+      "sha1": "b817028c58aec437bb2abb073fa2a0ffabe1af8b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/inventory/effect_background.png",
+      "sha1": "1c0af65bb1b95d142703b76696b670511b0ba6e1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/inventory/effect_background.png.mcmeta",
+      "sha1": "c325b820c10712748107a1cc186500069a0ebcc0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/inventory/effect_background_ambient.png",
+      "sha1": "f937d749805e5338e27f45c322ed08f80a47177b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/inventory/effect_background_ambient.png.mcmeta",
+      "sha1": "c325b820c10712748107a1cc186500069a0ebcc0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/loom/error.png",
+      "sha1": "2ced742b33a01581a557af6b70e6924fbfd2d053"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/loom/pattern.png",
+      "sha1": "9329dee9f0b68ebe9ff1546e44a844f0b88cafb7"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/loom/pattern_highlighted.png",
+      "sha1": "33690a6705a37d786f7ee58f1dbdc0a52537320b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/loom/pattern_selected.png",
+      "sha1": "86e2c7316512ebad8de745180fd96b16c3187064"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/loom/scroller.png",
+      "sha1": "7d1c5e2b10699d5be9bfab4f192f924c17d0827f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/loom/scroller_disabled.png",
+      "sha1": "e6256260f05d740e4eb99defb479d04db59df6c3"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot.png",
-      "sha1": "0282bf5a26793bd0780499da18aeeb74401c8182"
+      "sha1": "be9500be78195b4c30ded7c47d871ddab9d6a23b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/amethyst_shard.png",
+      "sha1": "6440fdb52c19b9fc0c66fcf3783ea2cdec134b46"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/axe.png",
+      "sha1": "188a3fa8dbe9ce2a6044bbc210ec0a81815c286a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/banner.png",
+      "sha1": "86cee38c65d0857b4e51f41f1e29dcdff7ce6a62"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/banner_pattern.png",
+      "sha1": "9baa151665e4e18cfa4ca2eafaccdd6fae370940"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/boots.png",
+      "sha1": "7318928d0e944c1d1584126827490d5a76308872"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/brewing_fuel.png",
+      "sha1": "e7dc211310c8beadd66fa4b384f6b429df9c0cc3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/chestplate.png",
+      "sha1": "171611f0c28d8d89b446111f9c5d44ac55e75ca1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/diamond.png",
+      "sha1": "53775f274da2df4f12504b958ced1ff816223336"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/dye.png",
+      "sha1": "f13ac4ee7b80029d8bd2bfd323090ed736dcfa2c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/emerald.png",
+      "sha1": "6e5deed850868c2614cd44296f59e21fa991dc0e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/helmet.png",
+      "sha1": "6290a0ed611313bc52523c39174c2ee027748f67"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/hoe.png",
+      "sha1": "e95c12e842a819fee53bb8f955dbaf80798ba9b4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/horse_armor.png",
+      "sha1": "64127db5b411b1725e8f21c23238424494f9e20c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/ingot.png",
+      "sha1": "fb5c7ad94f2676ad5a82d57dc105aa0d6765d70d"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/lapis_lazuli.png",
+      "sha1": "643e4ea1cae7e77a2e050ac0e39be309e148598e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/leggings.png",
+      "sha1": "c6d7ed2c7ade680de3f450806bb64b26164e9a57"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/llama_armor.png",
+      "sha1": "48a0c7e050a6e75398c4f1cb42386d93152ede11"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/nautilus_armor.png",
+      "sha1": "cf50a819c4c1440efaa098bddb07375d0ac2dc1c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/nautilus_armor_inventory.png",
+      "sha1": "26ed52914e21bbccf581ae7c49e862ee4defbf7e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/pickaxe.png",
+      "sha1": "68112467057a2cda2d28112d040c673215e94be4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/potion.png",
+      "sha1": "056dba7bf125969a63c61c03d271b770f9d9bccc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/quartz.png",
+      "sha1": "f73567bb68062c55b2f796b5a83e707dcab8fb83"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/redstone_dust.png",
+      "sha1": "abf9a0e9a5a42810a0ffe1bebe4649d0fc53730c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/saddle.png",
+      "sha1": "b00afd4dddca7748d28da92e6f9b8c9f3f345eb0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/shield.png",
+      "sha1": "7206ede731de22b21c6f113d11925409704b2b6f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/shovel.png",
+      "sha1": "a4435c31b3e2ebdda2fbce1344d703ac7fb7250c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/smithing_template_armor_trim.png",
+      "sha1": "ce50c14b88ef7e6d0d69c3f8931c86d1ef2cda64"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/smithing_template_netherite_upgrade.png",
+      "sha1": "223913ac842e67c83b32b6036a1318f25baee2e3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/spear.png",
+      "sha1": "db56bbf22fa49d2ad23d5d1556ae39c27ad71cde"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot/sword.png",
+      "sha1": "d5eaa7e200486c54fa222cac14dab6d5acfa4739"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot_highlight_back.png",
+      "sha1": "4d32ede47977eb0522bfdf3c7a7682907fc15e4e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot_highlight_back.png.mcmeta",
+      "sha1": "d5f535b19b8557079697d6fa66432e1bfa03bd54"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot_highlight_front.png",
+      "sha1": "f21e63917e7ac9b85b5e7c7ff85178d72b092472"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/slot_highlight_front.png.mcmeta",
+      "sha1": "d5f535b19b8557079697d6fa66432e1bfa03bd54"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/smithing/error.png",
+      "sha1": "9ec3917c74f0c8c88843086b69b941f44e08e0b1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/smoker/burn_progress.png",
+      "sha1": "5ad23e313c52131a5d2e73397c451e66a017b719"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/smoker/lit_progress.png",
+      "sha1": "73e08fc600a2dcb3fb6264a19e296ef49a4bfef8"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe.png",
+      "sha1": "a48e6d9a0befdc0528b095bd3b4f49064e492a7e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_highlighted.png",
+      "sha1": "eb41ac03f9e5af1db17b4bffe3b16e4b9f8d48ba"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_selected.png",
+      "sha1": "9eec54d5ac3fa43534549aaa6fdb01a4282f9e25"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/stonecutter/scroller.png",
+      "sha1": "7d1c5e2b10699d5be9bfab4f192f924c17d0827f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/stonecutter/scroller_disabled.png",
+      "sha1": "e6256260f05d740e4eb99defb479d04db59df6c3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/villager/discount_strikethrough.png",
+      "sha1": "2119ccdfe142005a2579a2b47bc5f5fa29f9b085"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/villager/experience_bar_background.png",
+      "sha1": "6d8a0366dc74c208fda6e91b65de52198430d0a0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/villager/experience_bar_current.png",
+      "sha1": "f6e9ca59769bc1f9a280cd8192c447593348701e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/villager/experience_bar_result.png",
+      "sha1": "490243ab5dc973d86ad78d75bf2576a0dee6baff"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/villager/out_of_stock.png",
+      "sha1": "13926367be476e52853b038a9d2ee448f4960058"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/villager/scroller.png",
+      "sha1": "124ad731fc093ae0c00ba7ed5bc75d0b511501ce"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/villager/scroller_disabled.png",
+      "sha1": "9492f2935a9ae65337f155c545b0e8c882f35dee"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/villager/trade_arrow.png",
+      "sha1": "56c1f8ee53a4741509459bd9f8fa543601190119"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/container/villager/trade_arrow_out_of_stock.png",
+      "sha1": "4f9f3247bd72f438dfd2bdc0b1e9d4c47467691f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/dialog/warning_button.png",
+      "sha1": "2c71d125b2fbc8a87bbe4511f2472c04d7169df6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/dialog/warning_button_disabled.png",
+      "sha1": "f8e69f4dda7d1988f91bbca78d1341ec83f9a9c4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/dialog/warning_button_highlighted.png",
+      "sha1": "e05c46ddcc44668b2eef6fa592f601a5058d8ac5"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/gamemode_switcher/selection.png",
+      "sha1": "6d7adb9e725512d0ce42dba895d45580f0e8d0f7"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/gamemode_switcher/slot.png",
+      "sha1": "34d59f1f3be00cd5720be780e1b8dc606ec778fa"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/air.png",
+      "sha1": "52df6d389e12dc286414b2185b10c8a4e706462a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/air_bursting.png",
+      "sha1": "1706c64eb6894dd166d01cf0ec41c40086db3700"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/air_empty.png",
+      "sha1": "7130695cadfa766f86de8e8c268ddbf3d1bbad29"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/armor_empty.png",
+      "sha1": "ff24fbd34a56ed8eab11efa4f6bc72573bcb72c8"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/armor_full.png",
+      "sha1": "86fd32df19931fe95f00a9ee4c55addf62324593"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/armor_half.png",
+      "sha1": "bbece213b5820d605049f849cdfd5b27d1b00dc6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/crosshair.png",
+      "sha1": "279a45bbf41786833310bed09ae84e140c1baa76"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_background.png",
+      "sha1": "98152e90f180b555df8b4fd9573b2db004bc26e7"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_full.png",
+      "sha1": "4da794718ad849c4429e395c9fcf786ab750c12f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_progress.png",
+      "sha1": "7b07dfece0af1ec2d8708e49efb1bdfa78d50928"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/effect_background.png",
+      "sha1": "a0dabfc3cab22f40c9a73844c0877ecc2f13d04c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/effect_background_ambient.png",
+      "sha1": "bd1586da20a84efdc55b1d56383d2a60a70c62af"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/experience_bar_background.png",
+      "sha1": "d0733bdcf39287d56e97c12d47e2406defb31b4b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/experience_bar_progress.png",
+      "sha1": "d3b97fbd589c57f215d4fe288d9702d8672a86bb"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/food_empty.png",
+      "sha1": "45915ca0e03d675e88b9c919b3c6c3744f204d89"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/food_empty_hunger.png",
+      "sha1": "4ec47dd604e930e4b07d5d44c454c6f3ff495843"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/food_full.png",
+      "sha1": "acdfa742ec543833360a7ba40c828c6b30f67f51"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/food_full_hunger.png",
+      "sha1": "28fab0bde5bc7aa2a375f2009d71be939627feaa"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/food_half.png",
+      "sha1": "e9dbdf70b8b60c65a5863ae050a5fb123cc94fe2"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/food_half_hunger.png",
+      "sha1": "b05842cb0cd3ba8ae1c71b6a57b7a64575ac0cb8"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full.png",
+      "sha1": "06bbc2f69a8c5d917ab98c053370b10ec4c0f9a3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full_blinking.png",
+      "sha1": "8fb662ac6e4eaa5225883995600ff06439b5e2bf"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half.png",
+      "sha1": "f9b9473c4baaf98904e77bb6aabaa2951546dcf6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half_blinking.png",
+      "sha1": "b4a46adcd97743417705d2d3591ca5084dc42102"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_full.png",
+      "sha1": "c6625308b24e1f406cd6c39aded6641f9e5c8bee"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_full_blinking.png",
+      "sha1": "e696331d1e02b00ee1d07f35dccda3c1ea1b1b43"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_half.png",
+      "sha1": "29a73e96d40b10ed0f6dadeb35cd32e6165a93a7"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_half_blinking.png",
+      "sha1": "cf86f653845e95147dc7330bf5fbac586ed96522"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/container.png",
+      "sha1": "49c7e710dadd57b20f85ad87c445ce9a767513e9"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/container_blinking.png",
+      "sha1": "7982f9e35aa94b4c77fc0e3ad7396d54756ad453"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/container_hardcore.png",
+      "sha1": "27e65cf402498398ccedfb80058658a40accf689"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/container_hardcore_blinking.png",
+      "sha1": "34e5c9cd5c672f5132ac5d6fc615afa0be864388"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/frozen_full.png",
+      "sha1": "dcddafa163271b33c765257c167cee3d3f4ed440"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/frozen_full_blinking.png",
+      "sha1": "dcddafa163271b33c765257c167cee3d3f4ed440"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/frozen_half.png",
+      "sha1": "9a11aa2c404f996c417fe9a444dadbe934d351b6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/frozen_half_blinking.png",
+      "sha1": "9a11aa2c404f996c417fe9a444dadbe934d351b6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_full.png",
+      "sha1": "63f21619ecc8fb29792a4221b9bc129d9dddc110"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_full_blinking.png",
+      "sha1": "63f21619ecc8fb29792a4221b9bc129d9dddc110"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_half.png",
+      "sha1": "dac00c2cc8eea5f38aad7766aab716ee236abc8d"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_half_blinking.png",
+      "sha1": "dac00c2cc8eea5f38aad7766aab716ee236abc8d"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/full.png",
+      "sha1": "4e95d51950223a380c509a5e332a011501a5a5e0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/full_blinking.png",
+      "sha1": "0c8b4f04e0745e32a95030049c506029475d3883"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/half.png",
+      "sha1": "67f47b3291a64b7776d739ff8d7aba01df7bbf4a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/half_blinking.png",
+      "sha1": "4b80b15cc5e61983fc130f28cc58457e8bc8eb4a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_full.png",
+      "sha1": "c13b9b69f1f33bf429f0284ece9c57e8e307f066"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_full_blinking.png",
+      "sha1": "9aad2a386c7697898aeee894ffe52fafba8774bb"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_half.png",
+      "sha1": "4a1a0b76bfeaed0ee9a5010dd22d7f8fab5c9ed1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_half_blinking.png",
+      "sha1": "6b730d4c55390b68deb022b6bcf61d42b18d27a3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_full.png",
+      "sha1": "fdd23ecabc2c01fcfe4d83eaab9664285635daa1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_full_blinking.png",
+      "sha1": "339931dde9640b3dbda40c6adf8a245465ac2caf"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_half.png",
+      "sha1": "b51107e08ce2727f6321ac2921f8ea794c178392"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_half_blinking.png",
+      "sha1": "ed2dc35f82dbddeaca6b8aed16298597c280c343"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_full.png",
+      "sha1": "ee9586dd02f4776a38893233b4e2cd621bf28352"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_full_blinking.png",
+      "sha1": "e7bd435de3f086c8450a2d4377126172dcce2549"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_half.png",
+      "sha1": "2a88f98de946b192a78de06b6cab952c160432ab"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_half_blinking.png",
+      "sha1": "f6683078eb178e109ee84701eaf10ac734d2aafa"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/vehicle_container.png",
+      "sha1": "2e831071fcdbca929c882aaaeaec463b189dad91"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/vehicle_full.png",
+      "sha1": "cf2a093e150e990ac10b31bba3eb0dea9fb0764c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/vehicle_half.png",
+      "sha1": "4eff1f63354c3ea81bce85aca73fe7f7218cf625"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/withered_full.png",
+      "sha1": "9c8a5dee063f67649ba96593dd11a64326a68b4a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/withered_full_blinking.png",
+      "sha1": "44c02f88a2dafbc5a2abf4d6287d168f54773832"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/withered_half.png",
+      "sha1": "80f07490daa520bab88dae684cb8b64abc04a69b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/withered_half_blinking.png",
+      "sha1": "4c6757df033c6bcf9fbb3b918e5b082a1b941354"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_full.png",
+      "sha1": "8cb92eb3676239e439d3d5b338456f14512134db"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_full_blinking.png",
+      "sha1": "580e8636c90fe14aca22f1283bfedb5317583a50"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_half.png",
+      "sha1": "1d85532b967f74ef532c9b0c6eb66f0d53e9e3b4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_half_blinking.png",
+      "sha1": "72ebcec9de7c1f5a09157e60f5c6999adabe7deb"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/hotbar.png",
+      "sha1": "28f253072b11fef62d1a7b9297ca05cf99ba1131"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/hotbar_attack_indicator_background.png",
+      "sha1": "df216dc9061032986565bcd7005595d7f11b75e2"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/hotbar_attack_indicator_progress.png",
+      "sha1": "a0aefa6111c123352eb5fc32ac9f361ce839e541"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_left.png",
+      "sha1": "774a102df5f22a95f9890b5f3c0679cfa4034ebc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_right.png",
+      "sha1": "c567385f150abedddfbc478ee6f69384b7da898f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/hotbar_selection.png",
+      "sha1": "52f709c48264cdba6331b7b9358392b5a6771afe"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/jump_bar_background.png",
+      "sha1": "af1495aa564c41d3fac5658b772ee442f2f826dc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/jump_bar_cooldown.png",
+      "sha1": "39b0b79fdb09a5dda91bbcb6787f97bf871a9427"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/jump_bar_progress.png",
+      "sha1": "f80cdd6372716b0de21b98a8be4b233f82fc31c5"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/locator_bar_arrow_down.png",
+      "sha1": "7511fc375065923421e5466fb07faecc4c90bfbe"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/locator_bar_arrow_down.png.mcmeta",
+      "sha1": "50061a43ea43047e74727d53f2b98246e0ce82ba"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/locator_bar_arrow_up.png",
+      "sha1": "e81ab2d55198770b2c8949e2544b87473be0155a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/locator_bar_arrow_up.png.mcmeta",
+      "sha1": "50061a43ea43047e74727d53f2b98246e0ce82ba"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/locator_bar_background.png",
+      "sha1": "def137e9845adb052523a6cefe0e36ea446d16ed"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/locator_bar_background.png.mcmeta",
+      "sha1": "e86a104cd38f0c7feef28304fafedfe8678825b6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/locator_bar_dot/bowtie.png",
+      "sha1": "992fef543194238b86f6e456645e8e49241079e9"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/locator_bar_dot/default_0.png",
+      "sha1": "52d652cc1f1c5fcc7edf20a43ee24452dcd5f9dc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/locator_bar_dot/default_1.png",
+      "sha1": "31b15cd99df760df4e05d53292fd31fba649e2d8"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/locator_bar_dot/default_2.png",
+      "sha1": "c86c5ab50026bd8d7b39ea4f10be1f227c2c3626"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/hud/locator_bar_dot/default_3.png",
+      "sha1": "64c68a03e7ef24eeeca47c478d7052e947aa1a2b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/accessibility.png",
+      "sha1": "1f4fc44972868289dc3e473c1a802150fd45f6a7"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/chat_modified.png",
+      "sha1": "f9a2d9ff427da731df6b5ebb19f8a03b5ac83c98"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/checkmark.png",
+      "sha1": "0d588dbec7bcb4c2f12ff40e1d4827a1ea371ae4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/draft_report.png",
+      "sha1": "c66ebfa35eeb276cd713e52805d03b0cbbea4112"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/info.png",
+      "sha1": "449cd9dce16b9597dc582ab675f1da3ce7406256"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/invite.png",
+      "sha1": "9c631cc136287fdde2b16f9048af8ded59074c4f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/language.png",
+      "sha1": "d42564e5f3a770e269fd39ab9292a80ba7b29f62"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/link.png",
+      "sha1": "26c4f8d5ff23eb9301fd5d977a98a8ff60ee94e2"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/link_highlighted.png",
+      "sha1": "00048cf8ff736a3b43486f887b75dab7c030a099"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/music_notes.png",
+      "sha1": "7e013b54c2876298c1f4137416627631cbf5f9b0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/music_notes.png.mcmeta",
+      "sha1": "0b631fcaea4e4c19cd8bc3952d13eb5c50f73081"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/new_realm.png",
+      "sha1": "7c79bb4a6fcb549fb676860dcd2efb1ac44c84ad"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/news.png",
+      "sha1": "580cbc19f3e153b7fd8db708b3f112d4e40ed89d"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/ping_1.png",
+      "sha1": "d81c99f31ffd9514a437cf650a41d383123a29fd"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/ping_2.png",
+      "sha1": "76558e56db8cb3d76e0c01871a215b68fe6fb091"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/ping_3.png",
+      "sha1": "c80199557b92c8fb7c0622f2b5ed2a64d0eb5e12"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/ping_4.png",
+      "sha1": "880afd1a512d3670404882c22adb27cec2b4d56b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/ping_5.png",
+      "sha1": "63e98788c486440cce60e2baa588a79e54fd3531"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/ping_unknown.png",
+      "sha1": "4b46f2bb2748fccbbe0a52b1a73ce48245987a24"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/search.png",
+      "sha1": "191580f77b4b70e127945f5b74baf66ad7763957"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/trial_available.png",
+      "sha1": "c93386a8a9e7bd4b3c32050f75f26af74223d187"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/trial_available.png.mcmeta",
+      "sha1": "e897d58eaa11d6977c2d3efcd0be669c1577bbcd"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/unseen_notification.png",
+      "sha1": "7603aca5b5b2dec811d81d8e3eb0e70c94843d53"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/video_link.png",
+      "sha1": "6231fac1fd7837fcf7653fc02bf19179bf46fe24"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/icon/video_link_highlighted.png",
+      "sha1": "15716cc9d27ef4af30ed16ba884cb7258232aa50"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/notification/1.png",
+      "sha1": "38a831c85a68d04410cba7b272ded1875849570e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/notification/2.png",
+      "sha1": "9fba27d7575c25d0153bc9eeee9ff512492ba558"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/notification/3.png",
+      "sha1": "c45f88f033d2e8fd0b4647013d2cfa2577dcea9c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/notification/4.png",
+      "sha1": "a4253bec96838f62c23b5b9bb3fa9468207cfc33"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/notification/5.png",
+      "sha1": "e678e5b63304740a691a4537427881261b1d9262"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/notification/more.png",
+      "sha1": "8bab0dafd539ae693059570da6ad917743861438"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/pending_invite/accept.png",
+      "sha1": "6c054ee1732c7d1a14df49cd3ba12459e9f509bb"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/pending_invite/accept_highlighted.png",
+      "sha1": "d50b418312e68fe1a9e14473d233fc6f65eca929"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/pending_invite/reject.png",
+      "sha1": "827f5b18efb6c8c5c89d2fa6f05e22da8c17864d"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/pending_invite/reject_highlighted.png",
+      "sha1": "d342d87c3f23086c3d715cd22009238c8c13bb34"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/player_list/make_operator.png",
+      "sha1": "366ff99a799f7dfd066c8e8a536231aa89cedaf2"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/player_list/remove_operator.png",
+      "sha1": "f3c3c2b933965cfc1516a3af72f9db825b375ea0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/player_list/remove_player.png",
+      "sha1": "d85a95d65785ff1152b5f7d6b56ceb668244db0b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/popup/background.png",
+      "sha1": "7233c5a02395d2a06c778f90f12675bd90180337"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/popup/background.png.mcmeta",
+      "sha1": "1da5ced5b70c5a9bcaec62208f6029eb16c952e1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/realm_status/closed.png",
+      "sha1": "4a22a4ec1bb6089690db1bec0077e1555b69b9d8"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/realm_status/expired.png",
+      "sha1": "5c64052a75dba68591db46a5b8ff2794794b4d1a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/realm_status/expires_soon.png",
+      "sha1": "b4622f4d1995422b3a8f6969540f255cb6afc810"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/realm_status/expires_soon.png.mcmeta",
+      "sha1": "133579fba6e486a37c06efaf22590442490d3975"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/realm_status/open.png",
+      "sha1": "bee3e4db2a0e36167893a9616a6ef627f19b483a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/button.png",
+      "sha1": "e0e4aa91261636e564fc13c9f6825e8551f5a0ae"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/button_highlighted.png",
+      "sha1": "4598ef9c63e5d3a7907dd9731011d3b768f45aa2"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay.png",
+      "sha1": "f5fd1e41d9e13e8c0d7a97cc1396c966c6459c07"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_disabled.png",
+      "sha1": "97b8208199ffd1d76a215b5a06c65ca6ac95e087"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_disabled_highlighted.png",
+      "sha1": "f5215f9053be068fdbec1328c9ed3145fbf9340a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_highlighted.png",
+      "sha1": "9f2d8362d3020e6cc558280b0f0f5f3cdfb61752"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/filter_disabled.png",
+      "sha1": "8316af8991958965a803d416c5fe293561794764"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/filter_disabled_highlighted.png",
+      "sha1": "53d3f4de77938eb06219c8c29065fcff42e488ae"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/filter_enabled.png",
+      "sha1": "8d2653a48a9175c51326bbe9880a429ce6ba3923"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/filter_enabled_highlighted.png",
+      "sha1": "65f763f9ca26ef14c65a131fadbf93f41d177544"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_disabled.png",
+      "sha1": "a54e3820683062e46b0404b14103c0c3ae389f4b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_disabled_highlighted.png",
+      "sha1": "b464dff55c3f1ec79fb361ca03044336e175187c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_enabled.png",
+      "sha1": "b360cb3101d66fe9340d1d0bda892ae93d9a5b71"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_enabled_highlighted.png",
+      "sha1": "325fd85370299fbbd291413fb93b2797485f03bc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay.png",
+      "sha1": "15cc2a499c364a85c1a1ef6776cb8672a9d0e21f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_disabled.png",
+      "sha1": "a4aab1ba746219f940972c1c80e39b459abc5b75"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_disabled_highlighted.png",
+      "sha1": "6f3b8c05e9a5f626d2286fac056ff0f32b1027a9"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_highlighted.png",
+      "sha1": "2fcc4b9a9e83f0caaf7df100f31e9e177aa2d1cc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/overlay_recipe.png",
+      "sha1": "b1e0da16b72fea06d3de786be92e6c02b076c96a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/overlay_recipe.png.mcmeta",
+      "sha1": "c325b820c10712748107a1cc186500069a0ebcc0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/page_backward.png",
+      "sha1": "95de0ad7ebe537620328dc85f004be59d87b311a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/page_backward_highlighted.png",
+      "sha1": "8cde72f45ffd9fc0165979767f7f6aac818dad2b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/page_forward.png",
+      "sha1": "56744fe4b0eca265cb595e01699efeaebff05d78"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/page_forward_highlighted.png",
+      "sha1": "a6b27c733a4e9541f692ac87ce7d1810b6a2cdcc"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/slot_craftable.png",
+      "sha1": "a6f76b12a2c5146375d2bc636a7fb4417e3816d3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/slot_many_craftable.png",
+      "sha1": "5f9392e96a680ad841d74ee1a4f9f41b05c47c8f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/slot_many_uncraftable.png",
+      "sha1": "090391372f5e2ddf27f649c460f4cb9b65170793"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/slot_uncraftable.png",
+      "sha1": "3e92ea32541a71b043752f413fdbbc49a9c142d4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/tab.png",
+      "sha1": "418e7486eaaebb3a8c40ec8292dfa9d8ed4219eb"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/recipe_book/tab_selected.png",
+      "sha1": "5896d1e364fc59b8c56617252ad98c1a61c1997d"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/incompatible.png",
+      "sha1": "4b46f2bb2748fccbbe0a52b1a73ce48245987a24"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/join.png",
+      "sha1": "2fb72a6b18f306c87e1d8245fedbf453512d5fd6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/join_highlighted.png",
+      "sha1": "6c98dc848cfc3311266496eeab0f1a99e83cd44b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/move_down.png",
+      "sha1": "a70b66a3184a6d3abacd18c2645f0c601c094084"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/move_down_highlighted.png",
+      "sha1": "fd19f8b96c389a3e5c87b3b74cdb97eec49f6298"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/move_up.png",
+      "sha1": "03794abfafb549bad2c26365bd3a7853530303c7"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/move_up_highlighted.png",
+      "sha1": "c39a7f101b1b19424126fdd4c64922113ef361bd"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/ping_1.png",
+      "sha1": "d81c99f31ffd9514a437cf650a41d383123a29fd"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/ping_2.png",
+      "sha1": "76558e56db8cb3d76e0c01871a215b68fe6fb091"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/ping_3.png",
+      "sha1": "c80199557b92c8fb7c0622f2b5ed2a64d0eb5e12"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/ping_4.png",
+      "sha1": "880afd1a512d3670404882c22adb27cec2b4d56b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/ping_5.png",
+      "sha1": "63e98788c486440cce60e2baa588a79e54fd3531"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/pinging_1.png",
+      "sha1": "f20f4fcd8bc6e80174a93a46028b07da01f0ed4f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/pinging_2.png",
+      "sha1": "d4d376963e8c4edd280c4b06a979ad9048f30887"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/pinging_3.png",
+      "sha1": "729cfb5ab3dc37155a94190e20e2399c21aff175"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/pinging_4.png",
+      "sha1": "62f1cd35fd5af17ef9342f98325a8acbe3b1c703"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/pinging_5.png",
+      "sha1": "1267e2cc4fe53b95379efb298ce6d54e7a3e784e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/server_list/unreachable.png",
+      "sha1": "4b46f2bb2748fccbbe0a52b1a73ce48245987a24"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/social_interactions/background.png",
+      "sha1": "8ce093d8c7c0e6a9e16d8ac3d9fd788f22fda4c7"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/social_interactions/background.png.mcmeta",
+      "sha1": "f86fb582eb611c9bcb58c2e8d03eab5861bb4f87"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/social_interactions/mute_button.png",
+      "sha1": "5e8e1632287301122f6fe0b5dd1439f4f43c589c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/social_interactions/mute_button_highlighted.png",
+      "sha1": "5d8ad5703b1c781e7d384bed2b4fc78793d1e1e0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/social_interactions/report_button.png",
+      "sha1": "2c71d125b2fbc8a87bbe4511f2472c04d7169df6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/social_interactions/report_button_disabled.png",
+      "sha1": "f8e69f4dda7d1988f91bbca78d1341ec83f9a9c4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/social_interactions/report_button_highlighted.png",
+      "sha1": "e05c46ddcc44668b2eef6fa592f601a5058d8ac5"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/social_interactions/unmute_button.png",
+      "sha1": "46293fd5c193c804eb273b7c2b5301da6e217429"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/social_interactions/unmute_button_highlighted.png",
+      "sha1": "3404ab2ca37051d4acb696f27a27bc59bad3fe0c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/spectator/close.png",
+      "sha1": "b0866eb3555cda5fd34e0aab4b556182407790d6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/spectator/scroll_left.png",
+      "sha1": "b1b45819e57bab566ac2b6f17e16150a6709581d"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/spectator/scroll_right.png",
+      "sha1": "2e4927762b687705486568173fc345dd931a93b3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/spectator/teleport_to_player.png",
+      "sha1": "59ea0421f1ad32ca264976aa6a09ca84620f1089"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/spectator/teleport_to_team.png",
+      "sha1": "6a0635d230e205de6678e7f39ea69e71893ebee7"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/statistics/block_mined.png",
+      "sha1": "f2baf71f6373ceabc7f66b044e7c207763da13aa"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/statistics/header.png",
+      "sha1": "a2ba14b0e1f89fa68f311611abd1eb84d7e57d89"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/statistics/item_broken.png",
+      "sha1": "0e76489d7cbd23654fc80995164f908949a6b038"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/statistics/item_crafted.png",
+      "sha1": "452f869fa92de5168982c184516f7a610509e9cd"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/statistics/item_dropped.png",
+      "sha1": "9e9e6bceb75ffba8127b0138e13e0fe796b15c88"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/statistics/item_picked_up.png",
+      "sha1": "7e6bd51021d5d90bf9bb07371e2fc7c5d62bee43"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/statistics/item_used.png",
+      "sha1": "3c9a1f82e065492900314530412cf1984c3f73ad"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/statistics/sort_down.png",
+      "sha1": "61c845fc0334f42676e39ebbbafc902efa3d0996"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/statistics/sort_up.png",
+      "sha1": "5b1678dae6ce576369946b47539c69eff078a419"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/advancement.png",
+      "sha1": "ee1ff3c11894c83203f6cfcb720139665827f6d9"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/mouse.png",
+      "sha1": "c11e0a90e0a242184cf25d091b9cbdac157474a4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/movement_keys.png",
+      "sha1": "5ca78a7fa7a56af058eeae9c56e99a613bb19509"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/now_playing.png",
+      "sha1": "ee1ff3c11894c83203f6cfcb720139665827f6d9"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/now_playing.png.mcmeta",
+      "sha1": "68fd1ae38a32e96511a553b41dcdc39ad7723a0e"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/recipe.png",
+      "sha1": "62691db63e34d5011e17ea904b2f910720a8bf23"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/recipe_book.png",
+      "sha1": "9066d147552c8ad86376214b78ed03ffe00327bb"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/right_click.png",
+      "sha1": "03f661b63f2b75d09f937786d470394d1bfa29cf"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/social_interactions.png",
+      "sha1": "12d6a39126cc1801d1eb3df3188add916617be22"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/system.png",
+      "sha1": "a8a3ea2e6635a40301ada7467a4c445199f13881"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/system.png.mcmeta",
+      "sha1": "6f5c9c7b68ab6c2ce24e1bc3be9189d7bd2817c7"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/tree.png",
+      "sha1": "20f9f49921140c670c3a02c74fba8d685e55a89b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/tutorial.png",
+      "sha1": "edc9a71abc0abbaec289f2c0d43e1926162a4f9c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/tutorial.png.mcmeta",
+      "sha1": "707103a186d1223aa158b18a803203af74bfd5b4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/toast/wooden_planks.png",
+      "sha1": "be3129d9c5bbbebb90772fe40b4005515c7f826c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/tooltip/background.png",
+      "sha1": "b2aed4a43f7962398644ee9978fedeefa41a6048"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/tooltip/background.png.mcmeta",
+      "sha1": "de0875ba66a42e7c165d798cb7b50f4f7cbed109"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/tooltip/frame.png",
+      "sha1": "529475e9e7fc1f6346f46d39249435a36e6c82b3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/tooltip/frame.png.mcmeta",
+      "sha1": "b1493925586be0f73fa7921e61ee2aabf1e346eb"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/transferable_list/move_down.png",
+      "sha1": "494bf0c90324070f77f8438c4259083259f11958"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/transferable_list/move_down_highlighted.png",
+      "sha1": "78cd244a44a6fda9d9aacb16e63cbc8a9c9ccaa9"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/transferable_list/move_up.png",
+      "sha1": "7d0e42ceef42b009e3188d54444e2bb0ac5b1080"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/transferable_list/move_up_highlighted.png",
+      "sha1": "db55d4b39608ce27429e47ecc4a75d9a248886d0"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/transferable_list/select.png",
+      "sha1": "7f442216cae16cdafb654d6f91f5c42a6443f80d"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/transferable_list/select_highlighted.png",
+      "sha1": "67122cb3a4d789e28de8f6bc47936a75386aedc6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/transferable_list/unselect.png",
+      "sha1": "51df1ecf43964e54199a10219de5784718704ddf"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/transferable_list/unselect_highlighted.png",
+      "sha1": "f7b7718125cedad3b5979bb6a74d01a12c712386"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/button.png",
-      "sha1": "34ccef61fa7bd412be4e2179b12240b8b716a36c"
+      "sha1": "ca6ea7cb7556c7ec04cc135ed177edc977881032"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/button.png.mcmeta",
-      "sha1": "ce2b66c81863d9a7a5e4ecbdcfa79c8a3a7dc805"
+      "sha1": "11bf074d748f2449c8133e33f5c4ff652092d2de"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/button_disabled.png",
-      "sha1": "9219b3c9dd9b939aa594680cfc49bc43f36c3bee"
+      "sha1": "b22490b42d083392c062e9b612ab99501422c59f"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/button_disabled.png.mcmeta",
-      "sha1": "ce2b66c81863d9a7a5e4ecbdcfa79c8a3a7dc805"
+      "sha1": "9ffeef6939aac78028b8dc7a8d637f03ba6f4b01"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png",
-      "sha1": "2165aaa43460ae139962c4dee6f755f2e059c62a"
+      "sha1": "9199a54304fe283f5498bb5ade01d1d44a784193"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png.mcmeta",
-      "sha1": "ce2b66c81863d9a7a5e4ecbdcfa79c8a3a7dc805"
+      "sha1": "11bf074d748f2449c8133e33f5c4ff652092d2de"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox.png",
+      "sha1": "5b274bd871c7e11e8efa066c6954ddc21467bf66"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox_highlighted.png",
+      "sha1": "d302f142c7dded5c128c1f719302f2d7cf2d75bd"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox_selected.png",
+      "sha1": "e8ef68a2da685ef8add08b0fedfdfabab29d1ed6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox_selected_highlighted.png",
+      "sha1": "229d7e09ca58f2e6c7a1c059c9cb59455cc59328"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/cross_button.png",
+      "sha1": "ff450432c085319c0ac33f1740fd51877038d306"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/cross_button_highlighted.png",
+      "sha1": "278e1072848c99e6cfc20d78d2a75bcab1530b15"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/locked_button.png",
-      "sha1": "6fcd3a96699e8d0794db653e938277f7b45d3c39"
+      "sha1": "fc7d84da9705f432258db3d18078502f03314cf5"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/locked_button_disabled.png",
-      "sha1": "64f9fc21fa4b50914ea8b4f930346e50f75b14f4"
+      "sha1": "147cec4e36c50ea1dbe97c278450da0a411688b1"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/locked_button_highlighted.png",
-      "sha1": "b51e79672b689ffd156a1aada0765c267c3677da"
+      "sha1": "2f67a6109a404f81ba8716a73f90f6a9d65d3f70"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/page_backward.png",
+      "sha1": "549eb6b7092e0ae5120214387ff6e832a2f5818c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/page_backward_highlighted.png",
+      "sha1": "c2647f78884c02c980429333b27a02bd7d61a22f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/page_forward.png",
+      "sha1": "2779328a65f0dfe9a850cc1bda7338fd31d786f4"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/page_forward_highlighted.png",
+      "sha1": "3ba934c122988a25cc4ba74333d165171e0123e9"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/scroller.png",
+      "sha1": "59930a6569e62fb27ff854b5ef3202c4e03ba395"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/scroller.png.mcmeta",
+      "sha1": "e14ca8d600c37881158cf9893927e1dc7d8178ba"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/scroller_background.png",
+      "sha1": "5d6c0b0d2621a89d72d86295a3e5678e0d0ef6c6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/scroller_background.png.mcmeta",
+      "sha1": "e14ca8d600c37881158cf9893927e1dc7d8178ba"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/slider.png",
-      "sha1": "9219b3c9dd9b939aa594680cfc49bc43f36c3bee"
+      "sha1": "ed54e29d3f4042ee0da42f51dc7c798cf82aa37b"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/slider.png.mcmeta",
-      "sha1": "ce2b66c81863d9a7a5e4ecbdcfa79c8a3a7dc805"
+      "sha1": "9ffeef6939aac78028b8dc7a8d637f03ba6f4b01"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle.png",
-      "sha1": "35cf0fbd98cdfdc3179daa6738f70290b78d7d6e"
+      "sha1": "a8619f9b3f0fbdb801a72742b6abb31a126702a0"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle.png.mcmeta",
-      "sha1": "68ee2769421279a47c3300bdfb297a3508b947f9"
+      "sha1": "ca537cb0bdecc7e8692958f8b48af7f8cc017f71"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png",
-      "sha1": "2f553ea21a70339ebb9179340327fc89b35508cb"
+      "sha1": "aabf06359b19c976c2595330b475665776203768"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png.mcmeta",
-      "sha1": "68ee2769421279a47c3300bdfb297a3508b947f9"
+      "sha1": "ca537cb0bdecc7e8692958f8b48af7f8cc017f71"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png",
-      "sha1": "7536dba838f9823226998900ec752f106f6b6d64"
+      "sha1": "d0be00966212024764fa1717bcf4882ef57dbc8f"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png.mcmeta",
-      "sha1": "ce2b66c81863d9a7a5e4ecbdcfa79c8a3a7dc805"
+      "sha1": "9ffeef6939aac78028b8dc7a8d637f03ba6f4b01"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/slot_frame.png",
+      "sha1": "e8b575a427677daa643e306fcdcd03f09c27c2bf"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/tab.png",
+      "sha1": "2220e25a11c72dfe9a28a121f3ff0e79bb43ce4a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/tab.png.mcmeta",
+      "sha1": "5a6b2c24e2d1f06ed9c1aa8e2249fccb47d58db3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/tab_highlighted.png",
+      "sha1": "822d739d4d2e1e99b9274c0b1b898998ee187e22"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/tab_highlighted.png.mcmeta",
+      "sha1": "5a6b2c24e2d1f06ed9c1aa8e2249fccb47d58db3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected.png",
+      "sha1": "95a12187cdc830689c891efd4db20b7c5d00502b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected.png.mcmeta",
+      "sha1": "5a6b2c24e2d1f06ed9c1aa8e2249fccb47d58db3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected_highlighted.png",
+      "sha1": "4fa56fb39ad86bdc35ee77121d79bb6ffea30529"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected_highlighted.png.mcmeta",
+      "sha1": "5a6b2c24e2d1f06ed9c1aa8e2249fccb47d58db3"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/text_field.png",
+      "sha1": "b86cbafcdefbae48ea04b235842c3b82ecdb48ff"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/text_field.png.mcmeta",
+      "sha1": "9ffeef6939aac78028b8dc7a8d637f03ba6f4b01"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png",
+      "sha1": "db5ed0ef52bf2a7bdcb0a5b8bb5ea66762fabb93"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png.mcmeta",
+      "sha1": "9ffeef6939aac78028b8dc7a8d637f03ba6f4b01"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/unlocked_button.png",
-      "sha1": "c9193ed5cb1cf6b5652513928c4f0e1bbd88ce01"
+      "sha1": "8976432991503aeeb76342d46af3ff22313f4563"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/unlocked_button_disabled.png",
-      "sha1": "4e8e42b66122d799bea990312c980185b3cfd9e9"
+      "sha1": "4bb33ede57b2f0503a42c5d9bc91150768432809"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/widget/unlocked_button_highlighted.png",
-      "sha1": "bf50b45f7a055b0be2e7a50786a772c6f69d2bf5"
+      "sha1": "28145aa1ecda823b12f4d9c0318fa212de6b1643"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/world_list/error.png",
+      "sha1": "1962430ee09dc42ae596d0c59c3048fc030b986b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/world_list/error_highlighted.png",
+      "sha1": "3aac3b0051638f33612472e7fd5aea500102137b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/world_list/join.png",
+      "sha1": "7f442216cae16cdafb654d6f91f5c42a6443f80d"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/world_list/join_highlighted.png",
+      "sha1": "67122cb3a4d789e28de8f6bc47936a75386aedc6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/world_list/marked_join.png",
+      "sha1": "2fb72a6b18f306c87e1d8245fedbf453512d5fd6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/world_list/marked_join_highlighted.png",
+      "sha1": "6c98dc848cfc3311266496eeab0f1a99e83cd44b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/world_list/warning.png",
+      "sha1": "8cbb093dd9130a33c54d0c2f36a6f7c866585423"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/sprites/world_list/warning_highlighted.png",
+      "sha1": "ac37f5ba3b96aee26ceaeadf0f4dbdb9ad2a42d8"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/tab_header_background.png",
+      "sha1": "98e9996971bfd30fcf88186e6aba2ddc0ff28d9f"
     },
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/title/background/panorama_0.png",
@@ -2503,10 +4435,6 @@
     {
       "path": "overrides/kubejs/assets/minecraft/textures/gui/title/background/panorama_5.png",
       "sha1": "5590d3f3ade61330ae1abfebabc854189dcffa8c"
-    },
-    {
-      "path": "overrides/kubejs/assets/minecraft/textures/gui/widgets.png",
-      "sha1": "d70b870277c62f7c2dcd76d315eacc9a354185cf"
     },
     {
       "path": "overrides/kubejs/assets/supplementaries/lang/en_us.json",
@@ -2562,7 +4490,7 @@
     },
     {
       "path": "overrides/kubejs/server_scripts/kubejsstudio/recipes.js",
-      "sha1": "f7e77e20349f9facbe7ddad904f65a2a6bf1b7a9"
+      "sha1": "67a3acfd2d54c7e63989b572c1189d6ecf2a85ac"
     },
     {
       "path": "overrides/kubejs/server_scripts/kubejsstudio/tags/block.js",
@@ -2586,7 +4514,7 @@
     },
     {
       "path": "overrides/kubejsstudio/intel.json",
-      "sha1": "b18c7cac0e6d2a910ff55e88592fc47bec5ba0b5"
+      "sha1": "56bd3e8c7624fb3b4d611ec3d3a5f1f316d77daa"
     },
     {
       "path": "overrides/options.txt",
@@ -2654,7 +4582,7 @@
     },
     {
       "path": "overrides/xaero/minimap/worldgen test (1)/dim%ad_astra$mars/waypoints.txt",
-      "sha1": "3a01210d789c0e9e868ef5b0cf94673542b4f9ca"
+      "sha1": "c2dde55251ec631bdd1daf80b8e56e377c7898c3"
     },
     {
       "path": "overrides/xaero/minimap/worldgen test/config.txt",
@@ -3910,19 +5838,19 @@
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/-1_-1.xwmc.outdated",
-      "sha1": "a420a17634faf2c607950193a9b2264c232e2c68"
+      "sha1": "7e18effad7688abb6e69a3b0e8a860d25d011ec4"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/-1_0.xwmc.outdated",
-      "sha1": "03afda937174bf87caf30abc60b16afcfb35e2f4"
+      "sha1": "3e190dd4b44405899fa50f3eca258e49f4c5e071"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/0_-1.xwmc.outdated",
-      "sha1": "0c2cdc26928c6c5427fb204fcb3d506c9c1a4637"
+      "sha1": "93fe95c16a236462a1a09a15529714f9a197c29c"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/0_0.xwmc.outdated",
-      "sha1": "5d3654e0454ebf2ea3f634eb07d61a5333cff13b"
+      "sha1": "41df6be375d1f49fbcd9ec05c2cb32232b23f968"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/dimension_config.txt",

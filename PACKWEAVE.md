@@ -1,6 +1,6 @@
 # colonize mars
 
-**Minecraft 1.21.1 · NeoForge 21.1.265**, 100 mods (17 dependencies), 3 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.265**, 100 mods (17 dependencies), 4 resource packs, 1 shader
 
 ## Contents
 
@@ -68,6 +68,7 @@
 - [Jade 🔍](https://modrinth.com/project/jade) `15.10.6+neoforge`
 - [Just Enough Immersive Multiblocks](https://modrinth.com/project/jei-multiblocks) `1.21.1-1.0.6`
 - [Just Enough Items (JEI)](https://modrinth.com/project/jei) `19.64.0.455`
+- [Kilo's Industrial GUI](https://modrinth.com/project/kilos-industrial-gui) `v1.0.1`
 - [Kotlin for Forge](https://modrinth.com/project/kotlin-for-forge) `5.13.0`
 - [KubeJS Studio](https://www.curseforge.com/projects/1597398) `KubeJS Studio 1.3.0 (NeoForge 1.21.1)`
 - [LambDynamicLights - Dynamic Lights](https://modrinth.com/project/lambdynamiclights) `4.8.11+1.21.1`
