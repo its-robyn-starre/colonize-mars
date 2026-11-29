@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["mm_resources","vanilla","fabric","mod_resources","moonlight:merged_pack","file/CMGSS 2.0.0 neo.zip"]
+resourcePacks:["mm_resources","vanilla","fabric","mod_resources","moonlight:merged_pack"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -177,9 +177,9 @@ key_gui.xaero_map_zoom_in:key.keyboard.unknown
 key_gui.xaero_map_zoom_out:key.keyboard.unknown
 key_gui.xaero_quick_confirm:key.keyboard.right.shift
 key_gui.xaero_toggle_dimension:key.keyboard.unknown
-key_key.ftbteams.open_gui:key.keyboard.unknown
 key_key.oracle_index.open:key.keyboard.h
 key_key.oracle_index.search:key.keyboard.unknown
+key_key.ftbteams.open_gui:key.keyboard.unknown
 key_key.ftbquests.quests:key.keyboard.unknown
 key_key.ftbquests.cycle_pinned_tracker:key.keyboard.unknown
 key_key.ftbquests.gui.zoom_in:key.keyboard.equal

@@ -22,6 +22,7 @@ ServerEvents.generateData('after_mods', event => {
     event.json('kubejsstudio:recipe/ash_from_sealed', {"type":"minecraft:smelting","ingredient":{"tag":"create:runtime_generated/compat/embers/sealed"},"result":{"id":"supplementaries:ash"},"experience":0.1,"cookingtime":200})
     event.json('immersiveengineering:recipe/crafting/cokebrick', {"type":"minecraft:crafting_shaped","category":"misc","pattern":["#A#","ABA","#A#"],"key":{"#":{"item":"embers:caminite_blend"},"A":{"tag":"c:bricks/ash"},"B":{"item":"ad_astra:mars_stone"}},"result":{"id":"immersiveengineering:cokebrick","count":3}})
     event.json('kubejsstudio:recipe/cannonball_cutting', {"type":"farmersdelight:cutting","ingredients":[{"item":"supplementaries:cannonball"}],"tool":{"tag":"minecraft:pickaxes"},"result":[{"item":{"count":1,"id":"minecraft:quartz"},"chance":0.5},{"item":{"count":1,"id":"create:crushed_raw_copper"},"chance":0.3},{"item":{"count":1,"id":"create:crushed_raw_iron"},"chance":0.1},{"item":{"count":1,"id":"create:crushed_raw_tin"},"chance":0.1}]})
+    event.json('kubejsstudio:recipe/starcrete_bricks_clay', {"type":"minecraft:crafting_shapeless","ingredients":[{"item":"ad_astra:mars_sand"},{"item":"minecraft:potato"},{"type":"neoforge:components","items":"ceramicbucket:ceramic_bucket","components":{"bucketlib:fluid":{"amount":1000,"id":"minecraft:water"}}}],"result":{"id":"minecraft:nether_brick","count":8}})
 })
 ServerEvents.recipes(event => {
     event.shapeless(Item.of('minecraft:nether_brick', 8), ['ad_astra:mars_sand', 'minecraft:potato', 'minecraft:water_bucket']).id('kubejsstudio:starcrete_bricks')
@@ -32,7 +33,7 @@ ServerEvents.recipes(event => {
     event.shaped(Item.of('immersiveengineering:basic_engineering', 2), ['#A', 'A#'], { '#': '#c:plates/iron', 'A': 'minecraft:nether_bricks' }).id('kubejsstudio:crafting/basic_engineering_iron')
     event.shaped('modernfoundry:seared_drain', ['#A#'], { '#': 'embers:fluid_pipe', 'A': '#modernfoundry:seared_blocks' }).id('kubejsstudio:seared_drain_fluidpipe')
     event.shaped(Item.of('immersiveengineering:treated_wood_horizontal', 5), ['#A#', 'ABA', '#A#'], { '#': '#c:silicon', 'A': 'embers:sealed_planks', 'B': 'immersiveengineering:creosote_bucket' }).id('kubejsstudio:treatedwood_silicon')
-    event.shaped('ceramicbucket:ceramic_bucket', ['# ', '##'], { '#': 'ad_astra:mars_cobblestone' }).id('kubejsstudio:ceramic_bucket_marsstone')
+    event.shaped('ceramicbucket:ceramic_bucket', ['# ', '##'], { '#': 'ad_astra:mars_stone' }).id('kubejsstudio:ceramic_bucket_marsstone')
     event.shaped('sophisticatedstorage:chest', ['###', '# #', '###'], { '#': 'ad_astra:mars_cobblestone' }).id('kubejsstudio:chest')
     event.remove({ id: 'excessive_utilities:stone_drum_empty' })
     event.shaped('forestry:scoop', ['#A#', '###', ' # '], { '#': '#c:rods/iron', 'A': 'minecraft:iron_bars' }).id('kubejsstudio:scoop')

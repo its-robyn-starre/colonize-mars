@@ -950,7 +950,11 @@
     },
     {
       "path": "overrides/config/fabric/indigo-renderer.properties",
-      "sha1": "3c52e0eedee0b40fe4d7e89e4a69f16d3f14d81e"
+      "sha1": "22128141cd5545e24a11d6e4f4fb5e531a483d61"
+    },
+    {
+      "path": "overrides/config/fancymenu/assets/twry.png",
+      "sha1": "c04256b23cd19a9fecf48f3cf3b2598c5d7d8cfb"
     },
     {
       "path": "overrides/config/fancymenu/custom_gui_screens.txt",
@@ -958,23 +962,67 @@
     },
     {
       "path": "overrides/config/fancymenu/customizablemenus.txt",
-      "sha1": "17448fdc6b8e32382c01b752a2b06d063e9aba96"
+      "sha1": "e6ffb2badf3910d3152b706e0e369cc6f3a84c42"
+    },
+    {
+      "path": "overrides/config/fancymenu/customization/twry_title_screen_layout.txt",
+      "sha1": "4d78093fdbb9c144845357f670f97eddd8c99a07"
+    },
+    {
+      "path": "overrides/config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+      "sha1": "adc605cf794120522f34a402a4301baf4e59350d"
     },
     {
       "path": "overrides/config/fancymenu/legacy_checklist.txt",
       "sha1": "f1569161a6ad24cc61b02dece317ea16e351ff1e"
     },
     {
+      "path": "overrides/config/fancymenu/normalized_scroll_screens.json",
+      "sha1": "8f39232b4e0c6bbbb366de0fd7aaf67284956f8e"
+    },
+    {
       "path": "overrides/config/fancymenu/options.txt",
       "sha1": "b4d2f796a8ac61d08fe96781f5543af09326e913"
+    },
+    {
+      "path": "overrides/config/fancymenu/panoramas/capture_20261127_140122_c9c55416/.easy-panorama-optimized",
+      "sha1": "d2300284a124237dc0e348e096e84daf2634cdb9"
     },
     {
       "path": "overrides/config/fancymenu/panoramas/capture_20261127_140122_c9c55416/HOW-TO-USE.txt",
       "sha1": "105bc46292c8fc2f084ac0eb9fad7df0fc93787b"
     },
     {
+      "path": "overrides/config/fancymenu/panoramas/capture_20261127_140122_c9c55416/panorama/panorama_0.png",
+      "sha1": "faaff67b80f7ad8b5ca521e1c6d22a9f2826c1bb"
+    },
+    {
+      "path": "overrides/config/fancymenu/panoramas/capture_20261127_140122_c9c55416/panorama/panorama_1.png",
+      "sha1": "d43e0f7d9b8e529a6407801d0af75061938f053a"
+    },
+    {
+      "path": "overrides/config/fancymenu/panoramas/capture_20261127_140122_c9c55416/panorama/panorama_2.png",
+      "sha1": "949e6ec75194b36fab2cb5f872f9d42d0f8c4b25"
+    },
+    {
+      "path": "overrides/config/fancymenu/panoramas/capture_20261127_140122_c9c55416/panorama/panorama_3.png",
+      "sha1": "d6566031622521ba3a1ca00e9d9c3ffecc8d4717"
+    },
+    {
+      "path": "overrides/config/fancymenu/panoramas/capture_20261127_140122_c9c55416/panorama/panorama_4.png",
+      "sha1": "7d204c8bd52cd12b69f3bd00327186c9cc7ec676"
+    },
+    {
+      "path": "overrides/config/fancymenu/panoramas/capture_20261127_140122_c9c55416/panorama/panorama_5.png",
+      "sha1": "5590d3f3ade61330ae1abfebabc854189dcffa8c"
+    },
+    {
       "path": "overrides/config/fancymenu/panoramas/capture_20261127_140122_c9c55416/properties.txt",
       "sha1": "8dd6028879ac571eccf04b2e63009038df70b89a"
+    },
+    {
+      "path": "overrides/config/fancymenu/profile.json",
+      "sha1": "b415382e351122857f848824b8c3c30b3e859cd5"
     },
     {
       "path": "overrides/config/fancymenu/ui_themes/cherry_blossom.json",
@@ -1062,7 +1110,7 @@
     },
     {
       "path": "overrides/config/ftbquests/quests/chapters/hot_bricks_in_your_area.snbt",
-      "sha1": "95e3695ec837219046d4e0951b335ebca1e0d98e"
+      "sha1": "f0024affa1e5b22ef5f067193bea1406739aa989"
     },
     {
       "path": "overrides/config/ftbquests/quests/chapters/ii_mycolorology.snbt",
@@ -1074,7 +1122,7 @@
     },
     {
       "path": "overrides/config/ftbquests/quests/lang/en_us.snbt",
-      "sha1": "1d5731470a8a85656e9b3b62ce59fe7a7dd0fa9e"
+      "sha1": "e7652a75bb4f17e6b617d788f12438891677dc30"
     },
     {
       "path": "overrides/config/ftbteams-server.snbt",
@@ -1210,7 +1258,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "53d0cb38aa4cf9f5324351db629e38aa2b27cdee"
+      "sha1": "e233769c8fa8f6046fa759cad97e0f3a19f8f9ee"
     },
     {
       "path": "overrides/config/jade/hide-blocks.json",
@@ -1330,7 +1378,7 @@
     },
     {
       "path": "overrides/config/kubejsstudio.json",
-      "sha1": "fe05d8e4d70c4594c9a63c4a658419dfdefa29f5"
+      "sha1": "acc77ed05003f5e5ed7a61c809d9411cb69057e1"
     },
     {
       "path": "overrides/config/kubejsstudio/pending.json",
@@ -2266,7 +2314,7 @@
     },
     {
       "path": "overrides/config/worldedit/worldedit.properties",
-      "sha1": "5597ac9430062e2fec6c7d171749c8b9c9c57aa1"
+      "sha1": "71db9c6d6b94a58af74eea6a931ea5731b66e941"
     },
     {
       "path": "overrides/config/xaero/lib/client.cfg",
@@ -4482,7 +4530,7 @@
     },
     {
       "path": "overrides/kubejs/server_scripts/kubejsstudio/kubejsstudio.js",
-      "sha1": "d1b03ef80771eb987000227b77989667200ee257"
+      "sha1": "20d246ad35beb3790805e7452baf3866896e4054"
     },
     {
       "path": "overrides/kubejs/server_scripts/kubejsstudio/loot_tables.js",
@@ -4490,7 +4538,7 @@
     },
     {
       "path": "overrides/kubejs/server_scripts/kubejsstudio/recipes.js",
-      "sha1": "67a3acfd2d54c7e63989b572c1189d6ecf2a85ac"
+      "sha1": "9b19406cbd7b7d2ff776f471fb80e4d3ea536cb9"
     },
     {
       "path": "overrides/kubejs/server_scripts/kubejsstudio/tags/block.js",
@@ -4514,11 +4562,11 @@
     },
     {
       "path": "overrides/kubejsstudio/intel.json",
-      "sha1": "56bd3e8c7624fb3b4d611ec3d3a5f1f316d77daa"
+      "sha1": "f1e2012b9a5899c126c782b2e819aa3f62f1a416"
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "5b7b871133bb9bdab437d460d4ae69c70b043a21"
+      "sha1": "4120877b77903226dc36785123b1932b314e4e5c"
     },
     {
       "path": "overrides/patchouli_data.json",
@@ -5838,19 +5886,19 @@
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/-1_-1.xwmc.outdated",
-      "sha1": "7e18effad7688abb6e69a3b0e8a860d25d011ec4"
+      "sha1": "1b3737a945a7760fcdd3e5272ed073c2c23f77b5"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/-1_0.xwmc.outdated",
-      "sha1": "3e190dd4b44405899fa50f3eca258e49f4c5e071"
+      "sha1": "02a45c1ed34f803da7d5be4420c97adf9bece768"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/0_-1.xwmc.outdated",
-      "sha1": "93fe95c16a236462a1a09a15529714f9a197c29c"
+      "sha1": "96b89bcf1baae5a9be1671008429e64794b1c611"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/cache_1/0_0.xwmc.outdated",
-      "sha1": "41df6be375d1f49fbcd9ec05c2cb32232b23f968"
+      "sha1": "e4f4138daefcaa4f84d74639d9fdef4f0e81d53c"
     },
     {
       "path": "overrides/xaero/world-map/worldgen test (1)/ad_astra$mars/dimension_config.txt",

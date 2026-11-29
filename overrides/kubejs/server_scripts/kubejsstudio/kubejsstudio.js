@@ -314,3 +314,22 @@ ServerEvents.generateData('after_mods', event => {
       }
     )
 })
+// kubejsstudio custom: kubejsstudio:starcrete_bricks
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/starcrete_bricks',
+      {
+        "type": "kubejs:shapeless",
+        "result": {"id":"minecraft:nether_brick","count":8},
+        "ingredients": [
+          {"item":"ad_astra:mars_sand"},
+          {"item":"minecraft:potato"},
+          {"tag":"c:buckets/water"}
+        ],
+        "_kubejs_changed_marker": {
+          "source": "server_scripts:kubejsstudio/recipes.js",
+          "line": 27
+        }
+      }
+    )
+})
