@@ -1,6 +1,6 @@
 {
   "name": "colonize mars",
-  "version": "alpha-0.1.0",
+  "version": "alpha-0.1.1",
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.265",
