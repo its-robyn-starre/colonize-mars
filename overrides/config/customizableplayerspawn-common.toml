@@ -86,17 +86,17 @@ forbiddenSurfaceBlocks = ["minecraft:lava", "minecraft:magma_block"]
 #How to prepare terrain before placing the configured structure.
 #NONE places the structure directly.
 #ISLAND creates a deterministic natural-looking mound under the structure and clears the placement volume.
-terrainPreparationMode = "NONE"
+terrainPreparationMode = "ISLAND"
 #Extra horizontal blocks around the structure footprint affected by ISLAND terrain preparation.
 # Default: 10
 # Range: 0 ~ 64
 terrainPadding = 10
 #Top block used by ISLAND terrain preparation.
-terrainTopBlock = "minecraft:grass_block"
+terrainTopBlock = "ad_astra:mars_sand"
 #Subsurface fill block used by ISLAND terrain preparation.
-terrainFillBlock = "minecraft:dirt"
+terrainFillBlock = "ad_astra:mars_sand"
 #Deep core block used by ISLAND terrain preparation.
-terrainCoreBlock = "minecraft:stone"
+terrainCoreBlock = "ad_astra:mars_stone"
 #Use deterministic noise to break up ISLAND terrain edges.
 terrainEdgeNoise = true
 #Clear solid blocks, fluids, trees, and plants from the structure placement volume before placement.

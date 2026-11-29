@@ -45,8 +45,8 @@
   "pinnedFiles": [],
   "pinnedFolders": [],
   "favorites": [],
-  "recipesSelected": "kubejsstudio:ceramic_bucket_marsstone",
-  "recipesSearch": "kubejsstudio:ceramic_bucket_marsstone",
+  "recipesSelected": "forestry:clockwork_engine",
+  "recipesSearch": "forestry:clockwork_engine",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:destroyed_in_space",
   "tagsSearch": "",
@@ -59,6 +59,7 @@
   "createSearch": "",
   "filesOpen": [],
   "recentPicks": [
+    "item immersiveengineering:basic_engineering",
     "item ceramicbucket:ceramic_bucket",
     "item ad_astra:mars_cobblestone",
     "item #c:plates/steel",
@@ -69,8 +70,7 @@
     "item #c:buckets/water",
     "item modernfoundry:potion_bucket",
     "item forestry:scoop",
-    "item #c:rods/iron",
-    "item minecraft:iron_bars"
+    "item #c:rods/iron"
   ],
   "filesActive": -1
 }
