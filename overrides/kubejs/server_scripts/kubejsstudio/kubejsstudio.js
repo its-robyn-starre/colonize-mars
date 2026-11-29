@@ -344,7 +344,7 @@ ServerEvents.generateData('after_mods', event => {
         "key": {"#":{"item":"ad_astra:mars_cobblestone"}},
         "_kubejs_changed_marker": {
           "source": "server_scripts:kubejsstudio/recipes.js",
-          "line": 36
+          "line": 37
         }
       }
     )
